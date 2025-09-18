@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0fff0; /* nền xanh lá nhạt */
+}
+
+h1 {
+    color: #2e7d32; /* xanh lá đậm */
+    font-size: 24px;
+}
+
+h2 {
+    margin-top: 20px;
+    color: #388e3c; /* xanh lá vừa */
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    border: 2px solid #81c784; /* viền xanh nhạt */
+    margin: 10px 0;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #a5d6a7; /* viền xanh lá nhạt */
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #c8e6c9; /* nền xanh nhạt cho header */
+    color: #2e7d32;
+}
+
+input[type="text"] {
+    width: 40px;
+    padding: 5px;
+    border: 1px solid #81c784;
+    border-radius: 3px;
+}
+
+input[type="submit"] {
+    background-color: #a5d6a7;
+    border: 1px solid #66bb6a;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.cart-button, .remove-button, .button {
+    display: inline-block;
+    background-color: #81c784; /* xanh lá nhạt */
+    color: #fff;
+    padding: 5px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin: 5px 0;
+    border: 1px solid #4caf50; /* có viền */
+}
+
+.cart-button:hover, .remove-button:hover, .button:hover {
+    background-color: #66bb6a; /* xanh đậm hơn khi hover */
+}
+
+.remove-button {
+    background-color: #e57373; /* đỏ nhạt cho nút remove */
+    border: 1px solid #c62828;
+}
+
+p {
+    margin: 10px 0;
+    color: #2e7d32;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f8e9; /* xen kẽ hàng xanh lá nhạt */
+}
